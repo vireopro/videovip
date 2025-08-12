@@ -18,8 +18,9 @@
 
   #popupOverlay button {
     margin-top: 20px;
-    padding: 12px 24px;
-    font-size: clamp(18px, 2.5vw, 28px); /* To hơn, responsive */
+    padding: 1em 2em;
+    font-size: calc(2vw + 16px); /* 🚀 Auto-scale */
+    max-font-size: 48px; /* Giới hạn không quá to */
     font-weight: bold;
     background-color: #ff4444;
     color: white;
@@ -45,12 +46,13 @@
     cursor: pointer;
   }
 
-  /* Cỡ chữ lớn cho tiêu đề và link */
+  /* 🚀 Cỡ chữ auto-scale cho tiêu đề và link */
   #baitContent h2,
   #baitContent a,
   #realContent h2,
   #realContent a {
-    font-size: clamp(20px, 3vw, 32px); /* To và responsive */
+    font-size: calc(2.5vw + 18px); /* Auto-scale theo màn hình */
+    max-font-size: 50px; /* Không vượt quá 50px */
     white-space: nowrap; /* Không xuống dòng */
   }
 
