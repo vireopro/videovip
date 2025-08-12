@@ -1,0 +1,81 @@
+<style>
+  #popupOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+
+  #popupOverlay img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  #popupOverlay button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 17px;
+    font-weight: bold;
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background-color 0.3s;
+  }
+
+  #popupOverlay button:hover {
+    background-color: #e60000;
+  }
+
+  #baitContent * {
+    pointer-events: none;
+  }
+
+  #baitContent {
+    padding: 20px;
+    cursor: pointer;
+  }
+
+  #realContent {
+    display: none;
+    padding: 20px;
+  }
+</style>
+
+<!-- ✅ Popup -->
+<div id="popupOverlay">
+  <img alt="Popup Image" src="https://iili.io/FKJFHdJ.md.jpg" />
+  <button onclick="closePopup()">▶ Xem và quay lại để xem video</button>
+</div>
+
+<!-- ✅ Vùng mồi -->
+<div id="baitContent" onclick="showPopup()">
+  <h2>🔥 Link xem:</h2>
+  <a href="#">👉 Bấm vào đây</a>
+</div>
+
+<!-- ✅ Nội dung thật -->
+<div id="realContent">
+  <h2>🎬 Nội dung chính:</h2>
+  <a href="https://s.shopee.vn/AKPGSeaY1C" target="_blank" rel="noopener noreferrer">👉 Xem video ở đây</a>
+</div>
+
+<script>
+  function showPopup() {
+    document.getElementById("popupOverlay").style.display = "flex";
+  }
+
+  function closePopup() {
+    window.open("https://vt.tiktok.com/ZSky76wu3/", "_blank", "noopener,noreferrer");
+    document.getElementById("popupOverlay").style.display = "none";
+    document.getElementById("baitContent").style.display = "none";
+    document.getElementById("realContent").style.display = "block";
+  }
+</script>
